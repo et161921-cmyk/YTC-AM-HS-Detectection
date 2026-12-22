@@ -51,3 +51,24 @@ For comment collection, set `YOUTUBE_API_KEY` as an environment variable. Do not
 
 ## Ethical and usage limitations
 The dataset is source-limited and class-imbalanced. Group audit samples are small, so subgroup metrics are descriptive rather than conclusive. Model errors may wrongly flag legitimate political speech or miss harmful comments. Require trained human review, provide appeal/override processes, and do not use predictions as sole evidence for enforcement.
+## Live Demo
+
+Try the Amharic Hate Speech Detection application:
+
+https://et161921-cmyk.streamlit.app
+
+## GitHub Repository
+
+https://github.com/et161921-cmyk/YTC-AM-HS-Detectection
+
+## How to Test the Live Demo
+
+1. Open the Streamlit application.
+2. Select the Check a Comment tab.
+3. Enter an Amharic YouTube comment.
+4. Click the prediction button.
+5. Review the predicted class:
+   - 0 = Not Hate
+   - 1 = Hate
+6. Remember that predictions are experimental
+   and require human verification.
