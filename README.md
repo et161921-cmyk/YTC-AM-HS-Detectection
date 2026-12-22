@@ -54,7 +54,8 @@ The dataset is source-limited and class-imbalanced. Group audit samples are smal
 ## Live Demo
 
 Try the Amharic Hate Speech Detection application:
-ytc-am-hs-detectection ∙ main ∙ app.py
+
+https://et161921-cmyk-ytc-am-hs-detectection-app-pbelj6.streamlit.app
 
 ## GitHub Repository
 
