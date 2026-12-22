@@ -1,0 +1,26 @@
+[
+  {
+    "model": "Rule-Based NER (Baseline)",
+    "precision": 0.8846,
+    "recall": 0.5,
+    "f1": 0.6389,
+    "report": "              precision    recall  f1-score   support\n\n         GPE       1.00      0.93      0.96        14\n       GROUP       1.00      0.67      0.80         3\n         LOC       0.00      0.00      0.00         2\n         ORG       1.00      0.17      0.29        12\n      PERSON       0.67      0.40      0.50        15\n\n   micro avg       0.88      0.50      0.64        46\n   macro avg       0.73      0.43      0.51        46\nweighted avg       0.85      0.50      0.58        46\n",
+    "val_f1": 0.7164
+  },
+  {
+    "model": "MEMM Sequence Tagger (LogisticRegression)",
+    "precision": 0.9302,
+    "recall": 0.8696,
+    "f1": 0.8989,
+    "report": "              precision    recall  f1-score   support\n\n         GPE       1.00      0.93      0.96        14\n       GROUP       1.00      1.00      1.00         3\n         LOC       1.00      0.50      0.67         2\n         ORG       0.92      0.92      0.92        12\n      PERSON       0.86      0.80      0.83        15\n\n   micro avg       0.93      0.87      0.90        46\n   macro avg       0.95      0.83      0.87        46\nweighted avg       0.93      0.87      0.90        46\n",
+    "val_f1": 0.7792
+  },
+  {
+    "model": "LightGBM Sequence Tagger",
+    "precision": 0.7292,
+    "recall": 0.7609,
+    "f1": 0.7447,
+    "report": "              precision    recall  f1-score   support\n\n         GPE       1.00      0.93      0.96        14\n       GROUP       0.75      1.00      0.86         3\n         LOC       0.50      0.50      0.50         2\n         ORG       0.92      1.00      0.96        12\n      PERSON       0.38      0.40      0.39        15\n\n   micro avg       0.73      0.76      0.74        46\n   macro avg       0.71      0.77      0.73        46\nweighted avg       0.74      0.76      0.75        46\n",
+    "val_f1": 0.7209
+  }
+]

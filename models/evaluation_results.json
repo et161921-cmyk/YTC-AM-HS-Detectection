@@ -1,0 +1,142 @@
+[
+  {
+    "model": "LogisticRegression (Baseline)",
+    "val_macro_f1": 0.4844,
+    "accuracy": 0.9358,
+    "precision_hate": 0.0,
+    "recall_hate": 0.0,
+    "f1_hate": 0.0,
+    "macro_f1": 0.4834,
+    "confusion_matrix": [
+      [
+        248,
+        0
+      ],
+      [
+        17,
+        0
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    Not Hate       0.94      1.00      0.97       248\n        Hate       0.00      0.00      0.00        17\n\n    accuracy                           0.94       265\n   macro avg       0.47      0.50      0.48       265\nweighted avg       0.88      0.94      0.90       265\n"
+  },
+  {
+    "model": "LogisticRegression (SMOTE + SentencePiece, th=0.3)",
+    "val_macro_f1": 0.6359,
+    "accuracy": 0.9472,
+    "precision_hate": 1.0,
+    "recall_hate": 0.1765,
+    "f1_hate": 0.3,
+    "macro_f1": 0.6363,
+    "confusion_matrix": [
+      [
+        248,
+        0
+      ],
+      [
+        14,
+        3
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    Not Hate       0.95      1.00      0.97       248\n        Hate       1.00      0.18      0.30        17\n\n    accuracy                           0.95       265\n   macro avg       0.97      0.59      0.64       265\nweighted avg       0.95      0.95      0.93       265\n"
+  },
+  {
+    "model": "MultinomialNB (SMOTE, th=0.65)",
+    "val_macro_f1": 0.6597,
+    "accuracy": 0.9057,
+    "precision_hate": 0.3333,
+    "recall_hate": 0.4706,
+    "f1_hate": 0.3902,
+    "macro_f1": 0.6696,
+    "confusion_matrix": [
+      [
+        232,
+        16
+      ],
+      [
+        9,
+        8
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    Not Hate       0.96      0.94      0.95       248\n        Hate       0.33      0.47      0.39        17\n\n    accuracy                           0.91       265\n   macro avg       0.65      0.70      0.67       265\nweighted avg       0.92      0.91      0.91       265\n"
+  },
+  {
+    "model": "ComplementNB (SMOTE, th=0.65)",
+    "val_macro_f1": 0.6597,
+    "accuracy": 0.9057,
+    "precision_hate": 0.3333,
+    "recall_hate": 0.4706,
+    "f1_hate": 0.3902,
+    "macro_f1": 0.6696,
+    "confusion_matrix": [
+      [
+        232,
+        16
+      ],
+      [
+        9,
+        8
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    Not Hate       0.96      0.94      0.95       248\n        Hate       0.33      0.47      0.39        17\n\n    accuracy                           0.91       265\n   macro avg       0.65      0.70      0.67       265\nweighted avg       0.92      0.91      0.91       265\n"
+  },
+  {
+    "model": "Calibrated LinearSVC (SMOTE, th=0.45)",
+    "val_macro_f1": 0.5441,
+    "accuracy": 0.9358,
+    "precision_hate": 0.0,
+    "recall_hate": 0.0,
+    "f1_hate": 0.0,
+    "macro_f1": 0.4834,
+    "confusion_matrix": [
+      [
+        248,
+        0
+      ],
+      [
+        17,
+        0
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    Not Hate       0.94      1.00      0.97       248\n        Hate       0.00      0.00      0.00        17\n\n    accuracy                           0.94       265\n   macro avg       0.47      0.50      0.48       265\nweighted avg       0.88      0.94      0.90       265\n"
+  },
+  {
+    "model": "RandomForest (SMOTE, th=0.35)",
+    "val_macro_f1": 0.6451,
+    "accuracy": 0.9396,
+    "precision_hate": 1.0,
+    "recall_hate": 0.0588,
+    "f1_hate": 0.1111,
+    "macro_f1": 0.5399,
+    "confusion_matrix": [
+      [
+        248,
+        0
+      ],
+      [
+        16,
+        1
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    Not Hate       0.94      1.00      0.97       248\n        Hate       1.00      0.06      0.11        17\n\n    accuracy                           0.94       265\n   macro avg       0.97      0.53      0.54       265\nweighted avg       0.94      0.94      0.91       265\n"
+  },
+  {
+    "model": "LightGBM (SMOTE, th=0.3)",
+    "val_macro_f1": 0.6508,
+    "accuracy": 0.9396,
+    "precision_hate": 0.6667,
+    "recall_hate": 0.1176,
+    "f1_hate": 0.2,
+    "macro_f1": 0.5843,
+    "confusion_matrix": [
+      [
+        247,
+        1
+      ],
+      [
+        15,
+        2
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n    Not Hate       0.94      1.00      0.97       248\n        Hate       0.67      0.12      0.20        17\n\n    accuracy                           0.94       265\n   macro avg       0.80      0.56      0.58       265\nweighted avg       0.93      0.94      0.92       265\n"
+  }
+]

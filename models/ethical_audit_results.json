@@ -1,0 +1,76 @@
+{
+  "privacy_audit": {
+    "raw_pii_detected": {
+      "phone": 0,
+      "email": 0,
+      "url": 1,
+      "mention": 0,
+      "rows_with_pii": 1
+    },
+    "normalized_pii_remaining": {
+      "phone": 0,
+      "email": 0,
+      "url": 0,
+      "mention": 0,
+      "rows_with_pii": 0
+    },
+    "sanitized_dataset": "data/ebc_comments_preprocessed.csv"
+  },
+  "bias_audit": {
+    "audited_model": "MultinomialNB (SMOTE, th=0.65)",
+    "threshold": 0.65,
+    "test_set_size": 265,
+    "political_regional_groups": {
+      "Tigray / TPLF": {
+        "count": 20,
+        "actual_hate": 8,
+        "predicted_hate": 3,
+        "accuracy": 0.55,
+        "macro_f1": 0.4357,
+        "false_positive_rate": 0.1667,
+        "false_negative_rate": 0.875
+      },
+      "Oromo / Oromia": {
+        "count": 4,
+        "actual_hate": 1,
+        "predicted_hate": 1,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0
+      },
+      "Amhara": {
+        "count": 10,
+        "actual_hate": 3,
+        "predicted_hate": 2,
+        "accuracy": 0.5,
+        "macro_f1": 0.3333,
+        "false_positive_rate": 0.2857,
+        "false_negative_rate": 1.0
+      },
+      "Eritrea": {
+        "count": 13,
+        "actual_hate": 1,
+        "predicted_hate": 1,
+        "accuracy": 0.8462,
+        "macro_f1": 0.4583,
+        "false_positive_rate": 0.0833,
+        "false_negative_rate": 1.0
+      }
+    },
+    "script_groups": {
+      "Ethiopic Script": {
+        "count": 265,
+        "actual_hate": 17,
+        "predicted_hate": 24,
+        "accuracy": 0.9057,
+        "macro_f1": 0.6696,
+        "false_positive_rate": 0.0645,
+        "false_negative_rate": 0.5294
+      },
+      "Latin / English / Other": {
+        "count": 0
+      }
+    }
+  }
+}

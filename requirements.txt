@@ -1,0 +1,16 @@
+pandas>=2.2,<3
+numpy>=2.0,<3
+scikit-learn==1.9.1
+scipy>=1.13
+imbalanced-learn>=0.14
+lightgbm>=4.6
+sentencepiece>=0.2
+seqeval>=1.2.2
+google-api-python-client>=2.100
+streamlit>=1.40
+joblib>=1.4
+matplotlib>=3.9
+seaborn>=0.13
+python-docx>=1.1
+python-pptx>=1.0
+nbformat>=5.10

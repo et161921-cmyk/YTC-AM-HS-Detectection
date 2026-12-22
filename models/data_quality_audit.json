@@ -1,0 +1,10 @@
+{
+  "total_raw_collected": 4636,
+  "null_or_blank_comments": 1,
+  "duplicate_comment_ids": 0,
+  "duplicate_comment_texts": 159,
+  "empty_after_normalization_and_stopwords": 253,
+  "final_clean_unique_comments": 4223,
+  "already_labeled": 312,
+  "new_candidate_hate_to_review": 833
+}
